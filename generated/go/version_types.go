@@ -117,6 +117,7 @@ import (
 	v2_5_0_p16 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p16"
 	v2_5_0_p18 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p18"
 	v2_5_0_p20 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p20"
+	v2_5_0_p22 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p22"
 	v2_5_0_p3 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p3"
 	v2_5_0_p6 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p6"
 	v2_5_0_p8 "github.com/BlackMesaLTD/checkmk-api-spec/generated/go/v2_5_0/p8"
@@ -238,6 +239,7 @@ const (
 	BaselineV2_5_0_p16 BaselinePackage = "v2_5_0_p16"
 	BaselineV2_5_0_p18 BaselinePackage = "v2_5_0_p18"
 	BaselineV2_5_0_p20 BaselinePackage = "v2_5_0_p20"
+	BaselineV2_5_0_p22 BaselinePackage = "v2_5_0_p22"
 )
 
 // BaselineFuncs contains all function references for a baseline package.
@@ -2722,6 +2724,28 @@ var registry = map[BaselinePackage]*BaselineFuncs{
 		FolderFieldMappings:                    v2_5_0_p20.FolderFieldMappings,
 		ExtractFolderField:                     v2_5_0_p20.ExtractFolderField,
 	},
+	BaselineV2_5_0_p22: {
+		AllSchemaNames:                         v2_5_0_p22.AllSchemaNames,
+		GetSchemaFieldNames:                    v2_5_0_p22.GetSchemaFieldNames,
+		GetSchemaRequiredFieldNames:            v2_5_0_p22.GetSchemaRequiredFieldNames,
+		HasSchema:                              v2_5_0_p22.HasSchema,
+		GetFieldDescription:                    v2_5_0_p22.GetFieldDescription,
+		GetFieldType:                           v2_5_0_p22.GetFieldType,
+		IsReadOnlyField:                        v2_5_0_p22.IsReadOnlyField,
+		IsRequiredField:                        v2_5_0_p22.IsRequiredField,
+		IsDeprecatedField:                      v2_5_0_p22.IsDeprecatedField,
+		GetValidEnumValues:                     v2_5_0_p22.GetValidEnumValues,
+		HasEnumConstraint:                      v2_5_0_p22.HasEnumConstraint,
+		HostCreateAttributeFieldNames:          v2_5_0_p22.HostCreateAttributeFieldNames,
+		HostCreateAttributeCompareKeyFields:    v2_5_0_p22.HostCreateAttributeCompareKeyFields,
+		ValidHostCreateAttributeTagAgentValues: v2_5_0_p22.ValidHostCreateAttributeTagAgentValues,
+		HostConfigFieldMappings:                v2_5_0_p22.HostConfigFieldMappings,
+		ExtractHostConfigField:                 v2_5_0_p22.ExtractHostConfigField,
+		FolderCreateAttributeFieldNames:        v2_5_0_p22.FolderCreateAttributeFieldNames,
+		FolderCreateAttributeCompareKeyFields:  v2_5_0_p22.FolderCreateAttributeCompareKeyFields,
+		FolderFieldMappings:                    v2_5_0_p22.FolderFieldMappings,
+		ExtractFolderField:                     v2_5_0_p22.ExtractFolderField,
+	},
 }
 
 // VersionToBaseline maps CheckMK versions to their baseline package.
@@ -2864,6 +2888,7 @@ var VersionToBaseline = map[string]BaselinePackage{
 	"2.4.0p39": BaselineV2_4_0_p37,
 	"2.4.0p40": BaselineV2_4_0_p37,
 	"2.4.0p41": BaselineV2_4_0_p37,
+	"2.4.0p42": BaselineV2_4_0_p37,
 	"2.5.0p1":  BaselineV2_5_0_p1,
 	"2.5.0p2":  BaselineV2_5_0_p1,
 	"2.5.0p3":  BaselineV2_5_0_p3,
@@ -2884,6 +2909,8 @@ var VersionToBaseline = map[string]BaselinePackage{
 	"2.5.0p18": BaselineV2_5_0_p18,
 	"2.5.0p19": BaselineV2_5_0_p18,
 	"2.5.0p20": BaselineV2_5_0_p20,
+	"2.5.0p21": BaselineV2_5_0_p20,
+	"2.5.0p22": BaselineV2_5_0_p22,
 }
 
 // MinorToLatestBaseline maps minor versions to their latest baseline.
@@ -2892,7 +2919,7 @@ var MinorToLatestBaseline = map[string]BaselinePackage{
 	"2.2": BaselineV2_2_0_p44,
 	"2.3": BaselineV2_3_0_p49,
 	"2.4": BaselineV2_4_0_p37,
-	"2.5": BaselineV2_5_0_p20,
+	"2.5": BaselineV2_5_0_p22,
 }
 
 // LookupBaseline returns the baseline package for a given CheckMK version.
