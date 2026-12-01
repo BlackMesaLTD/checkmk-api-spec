@@ -2607,7 +2607,7 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			Description: "The password for the SMTP connection.",
 			Type:        "string",
 			MinVersion:  "2.4",
-			MaxVersion:  "",
+			MaxVersion:  "2.5",
 		},
 		"user": {
 			Description: "The username for the SMTP connection.",
@@ -4900,6 +4900,14 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			MaxVersion:  "2.5",
 		},
 	},
+	"CheckboxWithManagementTypeDowntimeStateValues": {
+		"state": {
+			Description: "To enable or disable this field",
+			Type:        "string",
+			MinVersion:  "2.5",
+			MaxVersion:  "",
+		},
+	},
 	"CheckboxWithManagementTypeStateCaseValues": {
 		"state": {
 			Description: "To enable or disable this field",
@@ -5315,7 +5323,7 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			Description: "Additional attributes alongside the collection.",
 			Type:        "object",
 			MinVersion:  "2.2",
-			MaxVersion:  "",
+			MaxVersion:  "2.5",
 		},
 		"id": {
 			Description: "The name of this collection.",
@@ -6526,7 +6534,7 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			MaxVersion:  "",
 		},
 		"editable_by": {
-			Description: "Each password is owned by a group of users which are able to edit, delete and use existing passwords. By default, the admin group is the owner of a password.",
+			Description: "Each password is owned by a group of users which are able to edit, delete and use existing passwords. By default, the admin group is the owner of a password. Users without the permission to edit all passwords must specify one of their contact groups.",
 			Type:        "string",
 			MinVersion:  "2.5",
 			MaxVersion:  "",
@@ -7603,7 +7611,7 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			Description: "Additional attributes alongside the collection.",
 			Type:        "object",
 			MinVersion:  "2.2",
-			MaxVersion:  "",
+			MaxVersion:  "2.5",
 		},
 		"id": {
 			Description: "The name of this collection.",
@@ -7965,7 +7973,7 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			Description: "Additional attributes alongside the collection.",
 			Type:        "object",
 			MinVersion:  "2.2",
-			MaxVersion:  "",
+			MaxVersion:  "2.5",
 		},
 		"id": {
 			Description: "The name of this collection.",
@@ -12774,6 +12782,20 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			MaxVersion:  "",
 		},
 	},
+	"LegacyMultiSiteCollectionExtensions": {
+		"incomplete": {
+			Description: "Whether objects are missing from the collection. True when a site could not be reached.",
+			Type:        "boolean",
+			MinVersion:  "2.5",
+			MaxVersion:  "",
+		},
+		"unreachable_sites": {
+			Description: "The IDs of the sites that could not be reached. Their objects are missing from the collection.",
+			Type:        "array",
+			MinVersion:  "2.5",
+			MaxVersion:  "",
+		},
+	},
 	"Levels": {
 		"crit": {
 			Description: "The critical level of the SLA agreement.",
@@ -16025,6 +16047,14 @@ var UnionDescriptions = map[string]map[string]UnionField{
 			Description: "The SMS plug-in.",
 			Type:        "string",
 			MinVersion:  "2.2",
+			MaxVersion:  "",
+		},
+	},
+	"SMTPStoredPassword": {
+		"store_id": {
+			Description: "A password store ID",
+			Type:        "string",
+			MinVersion:  "2.5",
 			MaxVersion:  "",
 		},
 	},
