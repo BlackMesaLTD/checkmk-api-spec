@@ -252,6 +252,7 @@
     "2.4.0p40": {"spec":"2.4.0/p37.yaml","baseline":"2.4.0p37","package":"p37","is_baseline":false,"max_severity":"none","path":"v2_4_0/p37","import_alias":"v2_4_0_p37"},
     "2.4.0p41": {"spec":"2.4.0/p37.yaml","baseline":"2.4.0p37","package":"p37","is_baseline":false,"max_severity":"none","path":"v2_4_0/p37","import_alias":"v2_4_0_p37"},
     "2.4.0p42": {"spec":"2.4.0/p37.yaml","baseline":"2.4.0p37","package":"p37","is_baseline":false,"max_severity":"none","path":"v2_4_0/p37","import_alias":"v2_4_0_p37"},
+    "2.4.0p43": {"spec":"2.4.0/p37.yaml","baseline":"2.4.0p37","package":"p37","is_baseline":false,"max_severity":"none","path":"v2_4_0/p37","import_alias":"v2_4_0_p37"},
     "2.5.0p1": {"spec":"2.5.0/p1.yaml","baseline":"2.5.0p1","package":"p1","is_baseline":true,"max_severity":"initial","path":"v2_5_0/p1","import_alias":"v2_5_0_p1"},
     "2.5.0p2": {"spec":"2.5.0/p1.yaml","baseline":"2.5.0p1","package":"p1","is_baseline":false,"max_severity":"none","path":"v2_5_0/p1","import_alias":"v2_5_0_p1"},
     "2.5.0p3": {"spec":"2.5.0/p3.yaml","baseline":"2.5.0p3","package":"p3","is_baseline":true,"max_severity":"minor","path":"v2_5_0/p3","import_alias":"v2_5_0_p3"},
@@ -273,7 +274,8 @@
     "2.5.0p19": {"spec":"2.5.0/p18.yaml","baseline":"2.5.0p18","package":"p18","is_baseline":false,"max_severity":"none","path":"v2_5_0/p18","import_alias":"v2_5_0_p18"},
     "2.5.0p20": {"spec":"2.5.0/p20.yaml","baseline":"2.5.0p20","package":"p20","is_baseline":true,"max_severity":"breaking","path":"v2_5_0/p20","import_alias":"v2_5_0_p20"},
     "2.5.0p21": {"spec":"2.5.0/p20.yaml","baseline":"2.5.0p20","package":"p20","is_baseline":false,"max_severity":"none","path":"v2_5_0/p20","import_alias":"v2_5_0_p20"},
-    "2.5.0p22": {"spec":"2.5.0/p22.yaml","baseline":"2.5.0p22","package":"p22","is_baseline":true,"max_severity":"breaking","path":"v2_5_0/p22","import_alias":"v2_5_0_p22"}
+    "2.5.0p22": {"spec":"2.5.0/p22.yaml","baseline":"2.5.0p22","package":"p22","is_baseline":true,"max_severity":"breaking","path":"v2_5_0/p22","import_alias":"v2_5_0_p22"},
+    "2.5.0p23": {"spec":"2.5.0/p22.yaml","baseline":"2.5.0p22","package":"p22","is_baseline":false,"max_severity":"none","path":"v2_5_0/p22","import_alias":"v2_5_0_p22"}
   },
-  "last_checked": "2026-11-30T18:07:54Z"
+  "last_checked": "2026-12-07T18:14:08Z"
 }

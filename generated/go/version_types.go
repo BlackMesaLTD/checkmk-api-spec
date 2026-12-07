@@ -2889,6 +2889,7 @@ var VersionToBaseline = map[string]BaselinePackage{
 	"2.4.0p40": BaselineV2_4_0_p37,
 	"2.4.0p41": BaselineV2_4_0_p37,
 	"2.4.0p42": BaselineV2_4_0_p37,
+	"2.4.0p43": BaselineV2_4_0_p37,
 	"2.5.0p1":  BaselineV2_5_0_p1,
 	"2.5.0p2":  BaselineV2_5_0_p1,
 	"2.5.0p3":  BaselineV2_5_0_p3,
@@ -2911,6 +2912,7 @@ var VersionToBaseline = map[string]BaselinePackage{
 	"2.5.0p20": BaselineV2_5_0_p20,
 	"2.5.0p21": BaselineV2_5_0_p20,
 	"2.5.0p22": BaselineV2_5_0_p22,
+	"2.5.0p23": BaselineV2_5_0_p22,
 }
 
 // MinorToLatestBaseline maps minor versions to their latest baseline.
