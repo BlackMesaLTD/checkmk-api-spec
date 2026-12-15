@@ -16054,8 +16054,8 @@ var UnionDescriptions = map[string]map[string]UnionField{
 		"store_id": {
 			Description: "A password store ID",
 			Type:        "string",
-			MinVersion:  "2.5",
-			MaxVersion:  "",
+			MinVersion:  "2.4",
+			MaxVersion:  "2.5",
 		},
 	},
 	"SNMPCommunity": {
